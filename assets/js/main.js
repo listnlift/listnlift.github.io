@@ -1,9 +1,9 @@
 "use strict";
 /* ====== SITE SETTINGS: fill these in. Nothing is invented; empty values are handled gracefully. ====== */
 const CONFIG = {
-  whatsappNumber: "",   // digits only with country code, e.g. "91XXXXXXXXXX". Empty = WhatsApp opens its contact picker.
+  whatsappNumber: "917023729421",   // digits only with country code, e.g. "91XXXXXXXXXX". Empty = WhatsApp opens its contact picker.
   formEndpoint: "",     // e.g. a Formspree URL "https://formspree.io/f/xxxxxxx". Empty = inquiry is sent via WhatsApp.
-  social: { instagram: "", facebook: "", linkedin: "", youtube: "" } // full profile URLs. Empty = icon is hidden.
+  social: { instagram: "https://www.instagram.com/list.n.lift?fqnt=MWxsOTAxMzNwNHlydA%3D%3D&utm_source=qr", facebook: "https://www.facebook.com/people/List-N-Lift/61592805955067/?mibextid=wwXIfr&rdid=pkAHIeyoBCqdBoo9&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Ed1MPUhK2%2F%3Fmibextid%3DwwXIfr", linkedin: "", youtube: "youtube.com/@list-n-lift?si=ALYcKkknANhe2sLT&themeRefresh=1" } // full profile URLs. Empty = icon is hidden.
 };
 
 const $ = (s, r = document) => r.querySelector(s);

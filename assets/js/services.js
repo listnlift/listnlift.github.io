@@ -15,7 +15,14 @@
     dlg.querySelector(".modal-body").scrollTop = 0;
   };
   const close = () => { if (dlg.close) dlg.close(); else dlg.removeAttribute("open"); root.classList.remove("no-scroll"); };
-  document.querySelectorAll(".card[data-service]").forEach((c) => c.addEventListener("click", () => open(c)));
+  document.querySelectorAll(".card[data-service]").forEach((c) => {
+    c.addEventListener("click", () => open(c));
+    c.addEventListener("pointermove", (e) => {            // green spotlight follows the cursor
+      const r = c.getBoundingClientRect();
+      c.style.setProperty("--mx", e.clientX - r.left + "px");
+      c.style.setProperty("--my", e.clientY - r.top + "px");
+    });
+  });
   dlg.addEventListener("click", (e) => { if (e.target === dlg) close(); });   // click on backdrop
   dlg.addEventListener("close", () => root.classList.remove("no-scroll"));
   dlg.querySelector(".modal-close").addEventListener("click", close);
